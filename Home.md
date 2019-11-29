@@ -1,5 +1,5 @@
 # About the TSDZ-ESP32 project
-This project allows you to interact with the TSDZ2 e-bike engine via an Android app.
+This project allows you to interact with the TSDZ2 e-bike engine via an Android app.  
 Through the app it is possible:
 * monitor all engine parameters
 * configure all engine parameters
@@ -8,15 +8,26 @@ Through the app it is possible:
 # Description
 The project requires some small hardware modifications that require a minimum of skill in the realization of small electronic circuits.
 
-The project is based on a small micro-controller board (ESP32) that operates as "man in the middle" between the Motor Controller and the Display. The ESP32 board has both WiFi and Bluetooth capabilities and communicates with the Android app.
+The project is based on a small micro-controller board [(ESP32)](https://www.espressif.com/en/products/hardware/esp32/overview) that operates as "man in the middle" between the Motor Controller and the Display. The ESP32 board has both WiFi and Bluetooth capabilities and communicates with the Android app.  
+Other components used are a DC-DC Step down converter to convert the Battery Voltage to 5v needed to power the ESP32, and a logic level converter that converts the serial interface signals between 5v level (used by LCD and controller) and 3.3V level (used by the ESP32).
 
-# HW Components
-### ESP32 DevKit
-![ESP32 DevKit](https://github.com/TSDZ-ESP32/TSDZ-ESP32-wiki/blob/master/images/ESP32DevKit.jpg)
-### DC-DC Step Down converter
-![DC-DC Step Down voltage converter](https://github.com/TSDZ-ESP32/TSDZ-ESP32-wiki/blob/master/images/StepDown.png)
-### Logic level converter
-![Logic level converter](https://github.com/TSDZ-ESP32/TSDZ-ESP32-wiki/blob/master/images/LogicLevelConverter.jpg)
+All the components are widely available and have a very limited cost.
 
 # Wiring scheme
 ![Wiring scheme](https://github.com/TSDZ-ESP32/TSDZ-ESP32-wiki/blob/master/images/Schema.png)
+
+**ESP32 Wiring**
+
+|ESP32 GPIO | Name | ESP32 funct. | Function | 6 pin Cable color|
+|-|-|-|-|-|
+|GPIO 16|RX2|UART 2 RX|Controller TX|Brown|
+|GPIO 17|TX2|UART 2 TX|Controller RX|Orange|
+|GPIO 33|D33|UART 1 RX|LCD TX|Orange|
+|GPIO 32|D32|UART 1 TX|LCD RX|Brown|
+|GPIO 4|D4|One Wire In.|DS18B20 Signal|-|
+|GPIO 1|TX0|UART 0 TX|USB debug RX|-|
+|GPIO 3|RX0|UART 0 RX|USB debug TX|-|
+
+The power is taken from the battery Vin signal coming from the LCD cable. In this way, turning on the display involves turning on the motor controller and the ESP module simultaneously (this helps also the controller OTA firmware update procedure).  
+The current absorbed from Vin during normal operation is limited (measured less than 30mA), therefore there are no problems for the display mosfet switch in supplying this current.  
+A resistor in series at the step-down input, limits the short-time current that occurs at switch-on when the step-down input capacitor is discharged.
