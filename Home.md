@@ -45,4 +45,4 @@ Optionally is possible to add an external temperature sensor (Dallas DS18B20 sen
 
 ![DS18B20 Temperature sensor](https://github.com/TSDZ-ESP32/TSDZ-ESP32-wiki/blob/master/images/DS18B20Schema.png)
 
-If enabled, the ESP32 module will limit the max motor current value sent to the controller board, according to the current motor temperature and the configured temperature thresholds. 
+If enabled, the ESP32 module will limit the max motor current value sent to the controller board, according to the actual motor temperature and the configured temperature thresholds. 
