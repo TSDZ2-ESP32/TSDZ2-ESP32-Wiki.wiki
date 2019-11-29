@@ -8,6 +8,10 @@ Through the app it is possible:
 # Description
 The project requires some small hardware modifications that require a minimum of skill in the realization of small electronic circuits.
 
+The TSDZ2 Controller must use [Official TSDZ2 Open Source Firmware](https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki).  
+Actually the ESP32 code is compatible with the 0.20.0.Beta1 firmware version on the controller side and the official OEM LCDs like VLCD5 (tested), VLCD6 (not tested) and XH18 (not tested) on the Display side.  
+In the future it will be possible to add support for different LCDs.
+
 The project is based on a small micro-controller board [(ESP32)](https://www.espressif.com/en/products/hardware/esp32/overview) that operates as "man in the middle" between the Motor Controller and the Display. The ESP32 board has both WiFi and Bluetooth capabilities and communicates with the Android app.  
 Other components used are a DC-DC Step down converter to convert the Battery Voltage to 5v needed to power the ESP32, and a logic level converter that converts the serial interface signals between 5v level (used by LCD and controller) and 3.3V level (used by the ESP32).
 
@@ -31,3 +35,10 @@ All the components are widely available and have a very limited cost.
 The power is taken from the battery Vin signal coming from the LCD cable. In this way, turning on the display involves turning on the motor controller and the ESP module simultaneously (this helps also the controller OTA firmware update procedure).  
 The current absorbed from Vin during normal operation is limited (measured less than 30mA), therefore there are no problems for the display mosfet switch in supplying this current.  
 A resistor in series at the step-down input, limits the short-time current that occurs at switch-on when the step-down input capacitor is discharged.
+
+# Temperature sensor
+Optionally is possible to add an external temperature sensor (Dallas DS18B20 sensor) to monitor the motor temperature. In this case it will be possible to monitor the motor temperature without modifying the motor controller board or removing the throttle control.
+
+![DS18B20 Temperature sensor](https://github.com/TSDZ-ESP32/TSDZ-ESP32-wiki/blob/master/images/DS18B20Schema.png)
+
+If enabled, the ESP32 module will limit the max motor current value sent to the controller board, according to the current motor temperature and the configured temperature thresholds. 
