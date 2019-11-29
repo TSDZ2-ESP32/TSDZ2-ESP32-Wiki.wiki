@@ -37,7 +37,7 @@ All the components are widely available and have a very limited cost.
 
 
 The power is taken from the battery Vin signal coming from the LCD cable. In this way, turning on the display involves turning on the motor controller and the ESP module simultaneously (this helps also the controller firmware update procedure).  
-The current absorbed from Vin during normal operation is limited (measured less than 30mA), therefore there are no problems for the display mosfet switch in supplying this current.  
+The current absorbed from Vin during normal operation is less than 30mA (measured about 27mA on 38V battery), therefore there are no problems for the display mosfet switch in supplying this current.  
 A resistor in series at the step-down input, limits the short-time current that occurs at switch-on when the step-down input capacitor is discharged.
 
 # Temperature sensor
