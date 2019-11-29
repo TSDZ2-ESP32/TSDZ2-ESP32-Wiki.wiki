@@ -33,7 +33,7 @@ All the components are widely available and have a very limited cost.
 |GPIO 3|RX0|UART 0 RX|debug TX|-|
 |-|VIN|Power In|5V supply|-|
 |-|GND|GND|GND|-|
-|-|3V3|3.3V|3.3V output|to Logic converter LV|
+|-|3V3|3.3V out|to Logic converter LV|-|
 
 
 The power is taken from the battery Vin signal coming from the LCD cable. In this way, turning on the display involves turning on the motor controller and the ESP module simultaneously (this helps also the controller firmware update procedure).  
