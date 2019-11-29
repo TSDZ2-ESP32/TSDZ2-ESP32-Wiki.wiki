@@ -31,6 +31,8 @@ All the components are widely available and have a very limited cost.
 |GPIO 4|D4|One Wire In.|DS18B20 Signal|-|
 |GPIO 1|TX0|UART 0 TX|USB debug RX|-|
 |GPIO 3|RX0|UART 0 RX|USB debug TX|-|
+|-|VIN|Power In|5V supply|-|
+|-|GND|GND|GND|-|
 
 The power is taken from the battery Vin signal coming from the LCD cable. In this way, turning on the display involves turning on the motor controller and the ESP module simultaneously (this helps also the controller firmware update procedure).  
 The current absorbed from Vin during normal operation is limited (measured less than 30mA), therefore there are no problems for the display mosfet switch in supplying this current.  
