@@ -1,6 +1,5 @@
 # About the TSDZ-ESP32 project
 This project allows you to interact with the TSDZ2 e-bike engine via an Android app.
-
 Through the app it is possible:
 * monitor all engine parameters
 * configure all engine parameters
@@ -18,3 +17,6 @@ The project is based on a small micro-controller board (ESP32) that operates as 
 ![DC-DC Step Down voltage converter](https://github.com/TSDZ-ESP32/TSDZ-ESP32-wiki/blob/master/images/StepDown.png)
 ### Logic level converter
 ![Logic level converter](https://github.com/TSDZ-ESP32/TSDZ-ESP32-wiki/blob/master/images/LogicLevelConverter.jpg)
+
+# Wiring scheme
+![Wiring scheme](https://github.com/TSDZ-ESP32/TSDZ-ESP32-wiki/blob/master/images/Schema.png)
