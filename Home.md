@@ -20,9 +20,9 @@ All the components are widely available and have a very limited cost.
 # Wiring scheme
 ![Wiring scheme](https://github.com/TSDZ-ESP32/TSDZ-ESP32-wiki/blob/master/images/Schema.png)
 
-**ESP32 Wiring**
+**ESP32 DevKit Wiring**
 
-|ESP32 GPIO | Name | ESP32 funct. | Function | 6 pin Cable color|
+|ESP32 GPIO | Pin Name | ESP32 funct. | Function | 6 pin Cable color|
 |-|-|-|-|-|
 |GPIO 16|RX2|UART 2 RX|to Controller TX|Brown|
 |GPIO 17|TX2|UART 2 TX|to Controller RX|Orange|
