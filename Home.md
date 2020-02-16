@@ -17,6 +17,12 @@ Other components used are a DC-DC Step down converter to convert the Battery Vol
 
 All the components are widely available and have a very limited cost.
 
+# The HW part is outdated.
+## I'm actually on the phase 2 of the project which, after the initial positive experimentation, involves the engineering of the HW part.
+## For this reason I designed a small PCB board that is completely integrated inside the motor. The only external part will by a small wire antenna routed together the LCD cable. See [https://github.com/TSDZ-ESP32/ESP32_TSDZ-PCB](https://github.com/TSDZ-ESP32/ESP32_TSDZ-PCB)
+## As soon as the new PCB arrives from PCB factory in China and the test is completed, i will update the Wiki.
+
+
 # Wiring scheme
 ![Wiring scheme](https://github.com/TSDZ-ESP32/TSDZ-ESP32-wiki/blob/master/images/Schema.png)
 
