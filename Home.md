@@ -6,7 +6,7 @@ The project provides:
 * A small PCB board connected between the Engine Controller Board and the Display.
 * An Android application used to interact with the TSDZ2 Engine Firmware through the Bluetooth interface
 
-The current setup uses the OEM display (VLCD5,VLCD6,HX18) and therefore ther is non need to get a new LCD.
+The current setup uses the OEM display (VLCD5,VLCD6,HX18) and therefore there is non need to get a new LCD.
 
 Actually the TSDZ2 Controller firmware is based on the TSDZ Open Source Firmware version 0.20.0-beta1 (the last Firmware released for the LCD3 display) to which I added some small changes and improvements. I have also in plan to support in future the last Open Source Firmware developed for the 860c and SW102 displays.
 
