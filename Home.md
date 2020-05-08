@@ -8,12 +8,12 @@ The project provides:
 
 The current setup uses the OEM display (VLCD5,VLCD6,HX18) and therefore ther is non need to get a new LCD.
 
-Actually the TSDZ2 Controller firmware is based on the TSDZ Open Source Firmware version 0.20.0-beta1 (the last Firmware relased for the LCD3 display) to which I added some small changes and improvements. I have also in plan to support in future the last Open Source Firmware developed for the 860c and SW102 displays.
+Actually the TSDZ2 Controller firmware is based on the TSDZ Open Source Firmware version 0.20.0-beta1 (the last Firmware released for the LCD3 display) to which I added some small changes and improvements. I have also in plan to support in future the last Open Source Firmware developed for the 860c and SW102 displays.
 
-The add on board is a small PCB (24x42mm) based on the ESP32 microcontroller. The board is small enough that could be placed inside the motor case just over the controller board. This board exposes the Bluetooth interface used by the Android application but exposes also the Standard [BT 4.0 Cycling Power Profile](https://www.bluetooth.com/blog/part-2-the-wheels-on-the-bike-are-bluetooth-smart-bluetooth-smart-bluetooth-smart/). In this way you could also use third party app (like Oruxmaps) and the app will be able to receive various parametrs like speed, cadence, istantaneous Power, accumulated energy etc. 
+The add on board is a small PCB (24x42mm) based on the ESP32 microcontroller. The board is small enough to be inserted inside the motor just over the controller board. The board exposes the Bluetooth interface used by the Android application but exposes also the Standard [BT 4.0 Cycling Power Profile](https://www.bluetooth.com/blog/part-2-the-wheels-on-the-bike-are-bluetooth-smart-bluetooth-smart-bluetooth-smart/). In this way you could also use third party app (like Oruxmaps) and the app will be able to receive various parametrs like speed, cadence, istantaneous Power, accumulated energy etc. 
 
 The Android application offers the following functionalities:
-* Two Dashboard showing all the current riding values like (Battery volt, battery current, speed, cadence, motor temperature, ecc..)
+* Two Dashboard showing all the current riding values like (Battery volt, battery current, speed, cadence, motor temperature, etc..)
 * Configuration of all the TSDZ2 Controller firmware parameters
 * OTA (Over The Air) ESP32 board Firmware update
 * OTA TSDZ2 Controller Firmware update
