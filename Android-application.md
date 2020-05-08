@@ -31,7 +31,7 @@
 
 * The upper right dots opens the Main Option Menu
 
-  <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Main-OptionMenu.png" width="20%">
+  <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Main-OptionMenu.png" width="25%">
 
 # Bluetooth Setup
 
