@@ -18,6 +18,7 @@ The add on board is a small PCB (24x42mm) based on the ESP32 microcontroller. Th
 ### [Android Application](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application)
 <img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Main-Status.png" width="30%">
 The Android application offers the following functionalities:
+
 * Two Dashboard showing all the current riding values like (Battery volt, battery current, speed, cadence, motor temperature, etc..)
 * Configuration of all the TSDZ2 Controller firmware parameters
 * OTA (Over The Air) ESP32 board Firmware update
