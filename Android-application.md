@@ -1,5 +1,10 @@
-# Main dashboards 
+# Index
 
+[Main dashboards](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#main-dashboards)
+
+[Bluetooth Setup](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#bluetooth-setup)
+
+# Main dashboards 
 
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Main-Status.png" width="40%">
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Main-Debug.png" width="40%">
@@ -45,7 +50,7 @@ Then start the connection service and insert the Pairing PIN.
 
 <b>The default PIN is 123456</b> but it is possible to change the pin when you flash a new ESP32 Firmware image.
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 # ESP32 Configuration
 <img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/ESP32-Config.png" width="30%">
 With this screen it is possible to setup.
