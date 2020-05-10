@@ -40,6 +40,7 @@
 
 # Bluetooth Setup
 
+<p>
 <img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/BT-Cfg.png" width="30%"> 
 
 At the first use of the app it is necessary select the Bluetooth device to connect to.
@@ -49,8 +50,8 @@ Press the 'scan' button to start the discovery of nearby Bluetooth devices then 
 Then start the connection service and insert the Pairing PIN. 
 
 <b>The default PIN is 123456</b> but it is possible to change the pin when you flash a new ESP32 Firmware image.
+</p>
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 # ESP32 Configuration
 <img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/ESP32-Config.png" width="30%">
 With this screen it is possible to setup.
