@@ -91,3 +91,11 @@ For the temperature control, compared to version 0.20.0-beta1, if you have the D
 </tr>
 </table>
 
+# Bike Firmware Update
+
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Start.png" width="30%">
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Message.png" width="30%">
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Progress.png" width="30%">
+This screen allows you to update the controller firmware.
+The "SELECT FILE" button allows to select the HEX image to flash. Once the HEX file is selected and verified, the "START UPDATE"button is enabled and allows to start the update process.
+
