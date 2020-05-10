@@ -49,7 +49,7 @@
 
 <table style="width:100%">
   <tr>
-    <td><img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/BT-Cfg.png" width="500px"> </td>
+    <td><img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/BT-Cfg.png" width="530px"> </td>
     <td>At the first use of the app it is necessary select the Bluetooth device to connect to.
 
 Press the 'scan' button to start the discovery of nearby Bluetooth devices then select the TSDZ2_ESP32 device and press OK to confirm the selection.
