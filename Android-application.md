@@ -81,7 +81,7 @@ Then start the connection service and insert the Pairing PIN.
 <table style="width:100%">
 <tr>
 <td>
-<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Bike-CFG.png" width="840px">
+<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Bike-CFG.png" width="900px">
 </td>
 <td>
 This is the main configuration screen to access to all the Controller parameters.
