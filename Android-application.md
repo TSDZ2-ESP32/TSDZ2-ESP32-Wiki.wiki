@@ -35,7 +35,6 @@
 
 # Bluetooth Setup
 
-
 <img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/BT-Cfg.png" width="30%"> 
 
 At the first use of the app it is necessary select the Bluetooth device to connect to.
@@ -44,7 +43,26 @@ Press the 'scan' button to start the discovery of nearby Bluetooth devices then 
 
 Then start the connection service and insert the Pairing PIN. 
 
-The default PIN is 123456 but it is possible to change the pin when you flash a new ESP32 Firmware image.
+<b>The default PIN is 123456</b> but it is possible to change the pin when you flash a new ESP32 Firmware image.
 
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+# ESP32 Configuration
+<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/ESP32-Config.png" width="30%">
+With this screen it is possible to setup.
 
+~ The data update frequency
 
+~ The DS18B20 motor temperature probe pin nr. (leave the default value "4")
+
+~ the message debug level (if a serial interface is connected to the board).
+
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+# Bike Configuration
+<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Bike-CFG.png" width="30%"> 
+This is the main configuration screen to access to all the Controller parameters.
+
+Read [0.20.0-beta1 Configuration Parameters](https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki/0.20.0-%28DEVELOPMENT%29-%7C-KT-LCD3-%7C-TSDZ2-%7C-Manual) to have a complete description of the various parameters.
+
+For the temperature control, compared to version 0.20.0-beta1, if you have the DS18B20 Themperature sensor connected to the ESP32 board, you could select the value "ESP32". In this case the Controller Throttle ADC input is not used.
+
+<br/><br/><br/><br/><br/><br/>
