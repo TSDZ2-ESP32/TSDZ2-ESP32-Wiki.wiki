@@ -32,7 +32,7 @@ The Android application offers the following functionalities:
 * OTA (Over The Air) ESP32 board Firmware update
 * OTA TSDZ2 Controller Firmware update
 * History log of all riding values (1 week of data retention)
-* Graphical visualization of all the log data
+* Graphical visualization of the log data
 </td>
 </tr>
 </table>
