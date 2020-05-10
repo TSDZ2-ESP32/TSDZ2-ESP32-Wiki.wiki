@@ -8,6 +8,8 @@
 
 [Bike Configuration](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#bike-configuration)
 
+[Bike Firmware Update](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#bike-firmware-update)
+
 # Main dashboards 
 
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Main-Status.png" width="40%">
@@ -93,9 +95,20 @@ For the temperature control, compared to version 0.20.0-beta1, if you have the D
 
 # Bike Firmware Update
 
-<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Start.png" width="30%">
-<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Message.png" width="30%">
-<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Progress.png" width="30%">
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Start.png" width="24%">
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Message.png" width="24%">
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Progress.png" width="24%">
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-End.png" width="24%">
 This screen allows you to update the controller firmware.
-The "SELECT FILE" button allows to select the HEX image to flash. Once the HEX file is selected and verified, the "START UPDATE"button is enabled and allows to start the update process.
+
+The "SELECT FILE" button allows to select the HEX image to flash. 
+
+Once the HEX file is selected and verified, the "START UPDATE"button is enabled.
+
+Once the "START UPDATE" is pressed, the ESP32 board wait for a Power-off / Power-on sequence in order to activate the Controller update procedure (STM8 bootloader activation).
+
+When the update process starts, the bottom part of the screen shows a progress indicator.
+
+At the end of the update proedure a popup message shows the operation result.
+ 
 
