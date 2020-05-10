@@ -15,8 +15,16 @@ The PCB board operates as "man in the middle" between motor controller and LCD. 
 <img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCB.jpg" width="50%">
 The add on board is a small PCB (24x42mm) based on the ESP32 microcontroller. The board is small enough to be inserted inside the motor just over the controller board. The board exposes the Bluetooth interface used by the Android application but exposes also the Standard [BT 4.0 Cycling Power Profile](https://www.bluetooth.com/blog/part-2-the-wheels-on-the-bike-are-bluetooth-smart-bluetooth-smart-bluetooth-smart/). In this way you could also use third party app (like Oruxmaps) and the app will be able to receive various parametrs like speed, cadence, istantaneous Power, accumulated energy etc.
 
+<br/>
+
 ### [Android Application](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application)
-<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Main-Status.png" width="30%">
+
+<table style="width:100%">
+<tr>
+<td>
+<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Main-Status.png" width="400px">
+</td>
+<td>
 The Android application offers the following functionalities:
 
 * Two Dashboard showing all the current riding values like (Battery volt, battery current, speed, cadence, motor temperature, etc..)
@@ -25,8 +33,11 @@ The Android application offers the following functionalities:
 * OTA TSDZ2 Controller Firmware update
 * History log of all riding values (1 week of data retention)
 * Graphical visualization of all the log data
+</td>
+</tr>
+</table>
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 # Note
 The project requires some small hardware modifications that require a minimum of soldering skill.
 
