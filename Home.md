@@ -6,9 +6,9 @@ The project provides:
 * A small PCB board connected between the Engine Controller Board and the Display.
 * An Android application used to interact with the TSDZ2 Engine Firmware through the Bluetooth interface
 
-The current setup uses the OEM display (VLCD5,VLCD6,HX18) and therefore there is non need to get a new LCD.
-
 Actually the TSDZ2 Controller firmware is based on the TSDZ Open Source Firmware version 0.20.0-beta1 (the last Firmware released for the LCD3 display) to which I added some small changes and improvements. I have also in plan to support in future the last Open Source Firmware developed for the 860c and SW102 displays.
+
+The PCB board operates as "man in the middle" between motor controller and LCD. It receives the messages sent from the controller, translates the messages to the OEM LCD protocol and then send the messages to the OEM LCD. This means that the current setup uses the OEM LCDs (VLCD5, VLCD6, HX18). I own the VLCD5 and this is the LCD i tested. But i'm confident that also VLCD6 and XH18 works since they uses the same protocol. In the future it will be possible to add support for different LCDs (as long as the protocol is known)
 
 The add on board is a small PCB (24x42mm) based on the ESP32 microcontroller. The board is small enough to be inserted inside the motor just over the controller board. The board exposes the Bluetooth interface used by the Android application but exposes also the Standard [BT 4.0 Cycling Power Profile](https://www.bluetooth.com/blog/part-2-the-wheels-on-the-bike-are-bluetooth-smart-bluetooth-smart-bluetooth-smart/). In this way you could also use third party app (like Oruxmaps) and the app will be able to receive various parametrs like speed, cadence, istantaneous Power, accumulated energy etc. 
 
@@ -20,17 +20,8 @@ The Android application offers the following functionalities:
 * History log of all riding values (1 week of data retention)
 * Graphical visualization of all the log data
 
-# Description
-The project requires some small hardware modifications that require a minimum of skill in the realization of small electronic circuits.
-
-The TSDZ2 Controller must use [Official TSDZ2 Open Source Firmware](https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki).  
-Actually the ESP32 code is compatible with the 0.20.0.Beta1 firmware version on the controller side and the official OEM LCDs like VLCD5 (tested), VLCD6 (not tested) and XH18 (not tested) on the Display side.  
-In the future it will be possible to add support for different LCDs.
-
-The project is based on a small micro-controller board [(ESP32)](https://www.espressif.com/en/products/hardware/esp32/overview) that operates as "man in the middle" between the Motor Controller and the Display. The ESP32 board has both WiFi and Bluetooth capabilities and communicates with the Android app.  
-Other components used are a DC-DC Step down converter to convert the Battery Voltage to 5v needed to power the ESP32, and a logic level converter that converts the serial interface signals between 5v level (used by LCD and controller) and 3.3V level (used by the ESP32).
-
-All the components are widely available and have a very limited cost.
+# Note
+The project requires some small hardware modifications that require a minimum of soldering skill.
 
 # The HW part is outdated.
 ## I'm actually on the phase 2 of the project which, after the initial positive experimentation, involves the engineering of the HW part.
