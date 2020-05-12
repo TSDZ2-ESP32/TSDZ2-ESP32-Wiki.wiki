@@ -1,7 +1,31 @@
 # PCB Installation
 
-## PCB Connectors
-![PCB](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/PCB.jpg)
+The borad should be connected to the wires coming from the LCD cable.
+
+This description takes as reference the 6 wire connector. Below an image showing the LCD connector on the Controller side.
+
+<table style="width:100%">
+<tr>
+<td>
+<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/MotorConn.png" width="400px">
+</td>
+<td>
+
+| Function | 6 pin Cable color|
+|-|-|
+|Controller TX - LCD RX|Brown |
+|Controller RX - LCD TX|Orange |
+|+Battery|Green|
+|+LCD|White|
+|Ground|Black|
+|Brake (not used)|Violet|
+
+</td>
+</tr>
+</table>
+
+<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/PCB.jpg" width="50%">
+<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/PCB-Rear.jpg" width="50%">
 
 * The Power connector is a JST XH type 3 Pin (2,54 mm pitch)
 * The optional Themperature Sensor Connector is a JST GH type 3 Pin (1,25 mm pitch)
