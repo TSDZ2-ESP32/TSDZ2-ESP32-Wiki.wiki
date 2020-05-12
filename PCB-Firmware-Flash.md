@@ -10,10 +10,12 @@ _**The FTDI MUST be configured for 3.3V Operations (NOT 5V!)**_
 
 _**If not you will damage the board.**_
 
+In the example image below this is done by putting the yellow Jumper in the 3V3 side
+
 ***
 
-<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/ESP32-FW/FTDI.jpg" width="25%">
-<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/ESP32-FW/PCB-Header.jpg" width="25%">
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/ESP32-FW/FTDI.jpg" width="40%">
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/ESP32-FW/PCB-Header.jpg" width="40%">
 
 * The **PCB RXD** Header pin goes to the **FTDI TXD** signal
 * The **PCB TXD** Header pin goes to the **FTDI RXD** signal
