@@ -10,6 +10,8 @@
 
 [Bike Firmware Update](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#bike-firmware-update)
 
+[ESP32 Firmware Update](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#esp32-firmware-update)
+
 # Main dashboards 
 
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Main-Status.png" width="40%">
@@ -110,7 +112,7 @@ Once the "START UPDATE" is pressed, the ESP32 board wait for a Power-off / Power
 When the update process starts, the bottom part of the screen shows a progress indicator.
 
 At the end of the update proedure a popup message shows the operation result.
- 
+
 # ESP32 Firmware Update
 
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/Android/ESP32-OTA.png" width="25%">
@@ -125,3 +127,14 @@ Once the BIN file is selected and verified it is possible to change the default 
 Once the "START UPDATE" is pressed, the update procedure start and the bottom part of the screen shows a progress indicator.
 
 At the end of the update proedure a popup message shows the operation result.
+
+# Data Graph View
+
+A Swipe Up from the main dashboard bring to the Graph View.
+From the Graph View press Back to return to the Dashboard
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/Android/Graph-Show.png" width="25%">
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/Android/Graph-SeriesSelect2.png" width="25%">
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/Android/Graph-LogSelect.png" width="25%">
+
+
+
