@@ -37,7 +37,7 @@ _**If not you will damage the board.**_
 When the flash is done. Disconnect the FTDI and then remove the IO0 Jumper in order to boot the ESP32 in normal mode.
 
 When the FTDI is connected, you could check the debug messages coming from the ESP32 using a program like [Putty](https://www.putty.org/).
-Conifugre Putty with the COM Port number od the FTDI adapter, 115200 Baud, 8 Bit, 1 stop bit and no parity.
+Confiugre Putty with the COM Port number od the FTDI adapter, 115200 Baud, 8 Bit, 1 stop bit and no parity.
 
 ***
 
