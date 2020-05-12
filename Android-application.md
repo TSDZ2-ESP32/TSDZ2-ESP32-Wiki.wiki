@@ -12,6 +12,8 @@
 
 [ESP32 Firmware Update](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#esp32-firmware-update)
 
+[Data Graph View](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#data-graph-view)
+
 # Main dashboards 
 
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Main-Status.png" width="40%">
@@ -132,6 +134,7 @@ At the end of the update proedure a popup message shows the operation result.
 
 A Swipe Up from the main dashboard bring to the Graph View.
 From the Graph View press Back to return to the Dashboard
+
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/Android/Graph-Show.png" width="25%">
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/Android/Graph-SeriesSelect2.png" width="25%">
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/Android/Graph-LogSelect.png" width="25%">
