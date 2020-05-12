@@ -1,1 +1,35 @@
-WIP
+You need to do this operation just once, before to install the PCB in the Motor.
+
+You need a USB to serial adapter (FTDI adapter) and connect the adapter to the ESP32 PCB Header.
+
+***
+
+**N.B.**
+
+_**The FTDI MUST be configured for 3.3V Operations (NOT 5V!)**_
+
+_**If not you will damage the board.**_
+
+***
+
+
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/ESP32-FW/FTDI.jpg" width="25%">
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/ESP32-FW/PCB-Header.jpg" width="25%">
+
+* The **PCB RXD** Header pin goes to the **FTDI TXD** signal
+* The **PCB TXD** Header pin goes to the **FTDI RXD** signal
+* The **PCB GND** Header pin goes to the **FTDI GND** signal
+* The **PCB 3V3** Header pin goes to the **FTDI VCC** signal
+* The **PCB IO0 Header Pin should be shorted to GND** before Power On in order to activate the Download mode
+
+1. Download and unzip the following file [esptool.zip](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/Tools/esptool.zip). This will create the directory esptool containing all the resources needed to flash the image.
+
+2. Enter in the directory esptool, copy in the "FW" directory the four firmware images files:
+   * bootloader.bin
+   * ota_data_initial.bin
+   * partition-table.bin
+   * TSDZ2-ESP32-Main.bin
+
+3. Connect the FTDI adapter to the PC.
+
+4. Finally launch the command "flash.bat".
