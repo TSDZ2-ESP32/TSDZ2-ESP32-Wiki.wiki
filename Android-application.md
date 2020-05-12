@@ -111,4 +111,17 @@ When the update process starts, the bottom part of the screen shows a progress i
 
 At the end of the update proedure a popup message shows the operation result.
  
+# ESP32 Firmware Update
 
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/Android/ESP32-OTA.png" width="25%">
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/Android/ESP32-OTA-PIN.png" width="25%">
+
+This screen allows you to update the ESP32 PCB firmware.
+
+The "SELECT FILE" button allows to select the BIN image to flash. 
+
+Once the BIN file is selected and verified it is possible to change the default Bluetooth Pairing PIN embedded into the Firmware BIN image. If the pin is forgotten there is no way to connect to the PCB and it will be necessary to flash a new image using the Hardware interface.
+
+Once the "START UPDATE" is pressed, the update procedure start and the bottom part of the screen shows a progress indicator.
+
+At the end of the update proedure a popup message shows the operation result.
