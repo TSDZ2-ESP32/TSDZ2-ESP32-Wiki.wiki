@@ -21,7 +21,7 @@ _**If not you will damage the board.**_
 * The **PCB 3V3** Header pin goes to the **FTDI VCC** signal
 * The **PCB IO0 Header Pin should be shorted to GND** before Power On in order to activate the Download mode
 
-1. Download and unzip the following file [esptool.zip](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/Tools/esptool.zip). This will create the directory esptool containing all the resources needed to flash the image.
+1. Download and unzip the file [esptool.zip](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/Tools/esptool.zip). This will create the directory esptool containing all the resources needed to flash the image.
 
 2. Enter in the directory esptool and copy in the "FW" directory the four firmware images files:
    * bootloader.bin
