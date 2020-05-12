@@ -42,11 +42,11 @@ The back side of the PCB shows the signal name for each connector pin.
 </table>
 
 * The Power connector is a **JST-XH 3 Pin** (2,54 mm pitch)
-* The optional Themperature Sensor Connector is a **JST-GH 3 Pin** (1,25 mm pitch)
+* The optional Temperature Sensor Connector is a **JST-GH 3 Pin** (1,25 mm pitch)
 * The Controller/LCD connector is a **JST-GH 4 Pin** (1,25 mm pitch)
 
 ![Power Connector](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/JST-XH-3P.jpg)
-![Themperature Sensor Connector](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/JST-GH-3P.jpg)
+![Temperature Sensor Connector](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/JST-GH-3P.jpg)
 ![Controller/LCD Connecotr](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/jst-GH-4P.jpg)
 
 **The relative cable with matching connectors could be easly found. (e.g. search on Aliexpress JST XH or JST GH)**
