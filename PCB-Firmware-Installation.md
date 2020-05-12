@@ -1,6 +1,6 @@
 You need to do this operation just once, before to install the PCB in the Motor.
 
-You need a USB to serial adapter (FTDI adapter) and connect the adapter to the ESP32 PCB Header.
+The flash operation is done using a USB to serial adapter (FTDI adapter) connected the to the ESP32 PCB Header.
 
 ***
 
@@ -23,7 +23,7 @@ _**If not you will damage the board.**_
 
 1. Download and unzip the following file [esptool.zip](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/Tools/esptool.zip). This will create the directory esptool containing all the resources needed to flash the image.
 
-2. Enter in the directory esptool, copy in the "FW" directory the four firmware images files:
+2. Enter in the directory esptool and copy in the "FW" directory the four firmware images files:
    * bootloader.bin
    * ota_data_initial.bin
    * partition-table.bin
@@ -44,7 +44,7 @@ Conifugre Putty with the COM Port number od the FTDI adapter, 115200 Baud, 8 Bit
 **N.B.**
 
 _**Never connect the FTDI VCC pin when the ESP32 is powered from the Bike Controller.**_
-_**In this case connect only the RX,TX and GND signals!**_
+_**In this case connect only the RXD,TXD and GND signals!**_
 
 ***
 
