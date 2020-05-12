@@ -36,6 +36,5 @@ The Android application offers the following functionalities:
 </tr>
 </table>
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 # Note
 The project requires some small hardware modifications that require a minimum of soldering skill.
