@@ -28,6 +28,7 @@ This description takes as reference the 6 wire connector. Below an image showing
 ![Wiring scheme](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/Wiring.png)
 
 ## PCB Connectors
+The back side of the PCB shows the signal name for each connector pin.
 
 <table style="width:100%">
 <tr>
