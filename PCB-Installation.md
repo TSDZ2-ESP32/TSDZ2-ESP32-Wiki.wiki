@@ -2,6 +2,8 @@
 
 This is the complex part of the modification. Requires **soldering skill** because you need to cut the wires coming from the Motor controller board and going to the LCD connector and solder these thin wires to a couple of small Wire to Board connectors.
 
+![PCB Position](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/PCBPosition.jpg)
+
 This description takes as reference the 6 wire LCD connector. Below an image showing the LCD connector of the Motor Controller.
 
 <table style="width:100%">
