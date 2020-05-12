@@ -7,7 +7,7 @@ This description takes as reference the 6 wire connector. Below an image showing
 <table style="width:100%">
 <tr>
 <td>
-<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/MotorConn.png" width="400px">
+<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/MotorConn.png" width="300px">
 </td>
 <td>
 
