@@ -39,39 +39,3 @@ The Android application offers the following functionalities:
 <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
 # Note
 The project requires some small hardware modifications that require a minimum of soldering skill.
-
-# The HW part is outdated.
-## I'm actually on the phase 2 of the project which, after the initial positive experimentation, involves the engineering of the HW part.
-## For this reason I designed a small PCB board that is completely integrated inside the motor. The only external part will by a small wire antenna routed together the LCD cable. See [https://github.com/TSDZ-ESP32/ESP32_TSDZ-PCB](https://github.com/TSDZ-ESP32/ESP32_TSDZ-PCB)
-## As soon as the new PCB arrives from PCB factory in China and the test is completed, i will update the Wiki.
-
-
-# Wiring scheme
-![Wiring scheme](https://github.com/TSDZ-ESP32/TSDZ-ESP32-wiki/blob/master/images/Schema.png)
-
-**ESP32 DevKit Wiring**
-
-|ESP32 GPIO | Pin Name | ESP32 funct. | Function | 6 pin Cable color|
-|-|-|-|-|-|
-|GPIO 16|RX2|UART 2 RX|to Controller TX|Brown|
-|GPIO 17|TX2|UART 2 TX|to Controller RX|Orange|
-|GPIO 33|D33|UART 1 RX|to LCD TX|Orange|
-|GPIO 32|D32|UART 1 TX|to LCD RX|Brown|
-|GPIO 4|D4|One Wire In.|DS18B20 Signal|-|
-|GPIO 1|TX0|UART 0 TX|debug RX|-|
-|GPIO 3|RX0|UART 0 RX|debug TX|-|
-|-|VIN|Power In|5V supply|-|
-|-|GND|GND|GND|-|
-|-|3V3|3.3V out|to Logic converter LV|-|
-
-
-The power is taken from the battery Vin signal coming from the LCD cable. In this way, turning on the display involves turning on the motor controller and the ESP module simultaneously (this helps also the controller firmware update procedure).  
-The current absorbed from Vin during normal operation is less than 30mA (measured about 27mA on 38V battery), therefore there are no problems for the display mosfet switch in supplying this current.  
-A resistor in series at the step-down input, limits the short-time current that occurs at switch-on when the step-down input capacitor is discharged.
-
-# Temperature sensor
-Optionally is possible to add an external temperature sensor (Dallas DS18B20 sensor) to monitor the motor temperature. In this case it will be possible to monitor the motor temperature without modifying the motor controller board or removing the throttle control.
-
-![DS18B20 Temperature sensor](https://github.com/TSDZ-ESP32/TSDZ-ESP32-wiki/blob/master/images/DS18B20Schema.png)
-
-If enabled, the ESP32 module will limit the max motor current value sent to the controller board, according to the actual motor temperature and the configured temperature thresholds. 
