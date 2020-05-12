@@ -1,8 +1,8 @@
 # PCB Installation
 
-The borad should be connected to the wires coming from the LCD cable.
+This is the complex part of the modification. Requires soldering skill because you need to cut the wires coming from the Controller LCD connector and solder these thin wires to a couple of small Wire to Board connectors. 
 
-This description takes as reference the 6 wire connector. Below an image showing the LCD connector on the Controller side.
+This description takes as reference the 6 wire connector. Below an image showing the LCD connector on the Motor (Controller) side.
 
 <table style="width:100%">
 <tr>
@@ -24,8 +24,16 @@ This description takes as reference the 6 wire connector. Below an image showing
 </tr>
 </table>
 
-<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/PCB.jpg" width="50%">
-<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/PCB-Rear.jpg" width="50%">
+<table style="width:100%">
+<tr>
+<td>
+<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/PCB.jpg" width="110%">
+</td>
+<td>
+<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/PCB-Rear.jpg" width="80%">
+</td>
+</tr>
+</table>
 
 * The Power connector is a JST XH type 3 Pin (2,54 mm pitch)
 * The optional Themperature Sensor Connector is a JST GH type 3 Pin (1,25 mm pitch)
@@ -43,3 +51,4 @@ Search on Aliexpress UF.L (or IPEX) wire Antenna 2.4GHz.
 
 
 ## Wiring Scheme
+![Wiring scheme](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/Wiring.png)
