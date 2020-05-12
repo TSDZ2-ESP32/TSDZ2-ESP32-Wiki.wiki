@@ -12,7 +12,6 @@ _**If not you will damage the board.**_
 
 ***
 
-
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/ESP32-FW/FTDI.jpg" width="25%">
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/ESP32-FW/PCB-Header.jpg" width="25%">
 
@@ -39,3 +38,13 @@ When the flash is done. Disconnect the FTDI and then remove the IO0 Jumper in or
 
 When the FTDI is connected, you could check the debug messages coming from the ESP32 using a program like [Putty](https://www.putty.org/).
 Conifugre Putty with the COM Port number od the FTDI adapter, 115200 Baud, 8 Bit, 1 stop bit and no parity.
+
+***
+
+**N.B.**
+
+_**Never connect the FTDI VCC pin when the ESP32 is powered from the Bike Controller.**_
+_**In this case connect only the RX,TX and GND signals!**_
+
+***
+
