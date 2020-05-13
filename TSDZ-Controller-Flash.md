@@ -4,9 +4,9 @@ There is also on Youtube a useful [video](https://www.youtube.com/watch?v=zChf_2
 
 There is only one **additional step** to do in order to enable the OTA update from the Android app. 
 Once this done, there will no longer be any need to connect the controller to the PC via the STLinkV2 to further update the Firmware.
-Check the Android application wiki page to see how to perform OTA update.
+(Check the Android application wiki page to see how to perform OTA update)
 
-The needed additional step to do with the STLinkV2 is the **STM8 bootloader activation** since it is factory disabled.
+The additional the step is the **STM8 bootloader activation** since it is factory disabled and should be done with  STVisualProgrammer and STLinkV2 like the initial Image programming.
 
 1. Select the "Option Byte" Tab in the STVisualProgrammer
 2. **Read the actual values of the "Option Byte" Memory Area from the controller**
