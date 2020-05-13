@@ -1,6 +1,8 @@
 # About the TSDZ-ESP32 project
 This project adds Bluetooth LE capabilities to the the TSDZ2 e-bike engine.
 
+[[images/PCB2.jpg | height=200px]]
+
 The project provides:
 * A new TSDZ2 controller firmware based on the [TSDZ Open source Firmware](https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki)
 * A small PCB board connected between the Engine Controller Board and the Display.
@@ -13,7 +15,7 @@ Actually the TSDZ2 Controller firmware is based on the TSDZ Open Source Firmware
 The board is a small PCB (24x42mm) based on the ESP32 microcontroller. The board is small enough to be inserted inside the motor just over the controller board.
 
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB/PCBPosition.jpg" width="48%">
-<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/PCB.jpg" width="48%">
+[[images/PCB2.jpg | height=200px]]
 
 The board exposes the Bluetooth interface used by the Android application but exposes also the [BT 4.0 Cycling Power Profile.](https://www.bluetooth.com/blog/part-2-the-wheels-on-the-bike-are-bluetooth-smart-bluetooth-smart-bluetooth-smart/)
 In this way you could also use third party app (like Oruxmaps) and the app will be able to receive various parametrs like speed, cadence, istantaneous Power, accumulated energy etc.
