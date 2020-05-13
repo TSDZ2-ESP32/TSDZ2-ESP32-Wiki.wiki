@@ -14,8 +14,8 @@ In the example image below this is done by putting the yellow Jumper in the 3V3 
 
 ***
 
-<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/ESP32-FW/FTDI.jpg" width="40%">
-<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/ESP32-FW/PCB-Header.jpg" width="40%">
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/ESP32-FW/FTDI.jpg" width="40%">
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/ESP32-FW/PCB-Header.jpg" width="40%">
 
 * The **PCB RXD** Header pin goes to the **FTDI TXD** signal
 * The **PCB TXD** Header pin goes to the **FTDI RXD** signal
@@ -25,9 +25,9 @@ In the example image below this is done by putting the yellow Jumper in the 3V3 
 
 For the connections use the dupont wires normally provided with the FTDI adapter.
 
-1. Download and unzip the file [esptool.zip](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/Tools/esptool.zip). This will create the directory esptool containing all the resources needed to flash the image.
+1. Download and unzip the file [esptool.zip](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/Tools/esptool.zip). This will create the directory esptool containing all the resources needed to flash the image.
 
-2. Enter in the directory esptool and copy in the "FW" directory the four firmware images files:
+2. Download the image files from [bin/ESP32 ](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/tree/master/bin/ESP32) wiki folder. Enter in the directory esptool and copy in the "FW" directory the four images files:
    * bootloader.bin
    * ota_data_initial.bin
    * partition-table.bin
