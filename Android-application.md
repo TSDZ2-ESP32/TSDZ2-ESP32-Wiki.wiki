@@ -45,7 +45,7 @@
   * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/walk_mode_icon.png" width="3%">: Walk Mode
   * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/cruise_mode_icon.png" width="3%">: Cruise Mode
 
-**The riding mode is selected on the LCD selecting the Wheel diameter**. **In this way even if you turn on the LCD, the last used mode is resumed**. In any case the speed displayed on the LCD is correct because the ESP32 uses the Wheel diameter selected in the Android Application and adjust the data sent to the LCD according to the wheel diameter selected on the LCD.
+**The riding mode is selected on the LCD selecting the Wheel diameter**. **In this way when you turn on the LCD, the last used mode is resumed**. In any case the speed displayed on the LCD is correct because the ESP32 uses the Wheel diameter selected in the Android Application and adjust the data sent to the LCD according to the wheel diameter selected on the LCD.
 * 27" select Torque Mode
 * 28" select Cadence Mode
 * 29" select eMtb Mode
