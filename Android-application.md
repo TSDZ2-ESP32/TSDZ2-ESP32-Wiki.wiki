@@ -20,6 +20,9 @@
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Main-Debug.png" width="40%">
 
 ### Swipe left/right to change view
+
+## Connection Service
+
 * Top left icon with the bluetooth logo shows the status of the backgroung connection service. 
    * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/bt_connected.png" width="3%">: service is running and is connected to the ESP32 board
    * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/bt_connecting.png" width="3%">: service is running and is trying to connect to the ESP32 Board
@@ -30,6 +33,9 @@
    <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Main-PersistentNotification.png" width="20%">
 
 * The bottom right circular button is used for start/stop the connection service
+
+## Riding mode and level 
+
 * The first icon and number in the bottom status bar shows the actual riding mode and level
   * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/off_mode_icon.png" width="3%">: Engine Off
   * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/power_mode_icon.png" width="3%">: Power Mode
@@ -39,10 +45,22 @@
   * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/walk_mode_icon.png" width="3%">: Walk Mode
   * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/cruise_mode_icon.png" width="3%">: Cruise Mode
 
+**The riding mode is selected on the LCD selecting the Wheel diameter**. In this way even if you turn off the LCD, the last used mode remains stored. In any case the speed displayed on the LCD is correct because the ESP32 uses the Wheel diameter selected in the Android Application and adjust the data sent to the LCD according to the wheel diameter selected on the LCD.
+* 27" select Torque Mode
+* 28" select Cadence Mode
+* 29" select eMtb Mode
+* All other walues for Power Mode
+
+## Bottom Status Bar
+
 * The bottom status bar could also shows the following icons
   * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/error_icon.png" width="3%">: System Error, a click over the icon will show the error details
   * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/brake_icon.png" width="3%">: Brakes engaged
   * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/street_icon.png" width="3%">: Street mode enabled
+
+**Street mode is selected on the LCD with the enable/disable 25Km/h setup option**.
+
+## Option Menu
 
 * The upper right dots opens the Main Option Menu
 
