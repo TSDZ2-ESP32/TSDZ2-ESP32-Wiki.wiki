@@ -40,5 +40,8 @@ The Android application offers the following functionalities:
 </tr>
 </table>
 
+## Download
+The last version of Android apk, ESP32 firmware, TSDZ controller firmware could be downloaded from the Wiki [bin](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/tree/master/bin) directory.
+ 
 # Note
 The project requires some small hardware modifications that require a minimum of soldering skill.
