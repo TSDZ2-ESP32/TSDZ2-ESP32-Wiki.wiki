@@ -1,6 +1,8 @@
 # About the TSDZ-ESP32 project
 This project adds Bluetooth LE capabilities to the the TSDZ2 e-bike engine.
 
+[[images/PCB2.jpg | height=200px]]
+
 The project provides:
 * A new TSDZ2 controller firmware based on the [TSDZ Open source Firmware](https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki)
 * A small PCB board connected between the Engine Controller Board and the Display.
