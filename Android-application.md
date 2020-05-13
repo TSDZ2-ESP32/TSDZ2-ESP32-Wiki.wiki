@@ -49,7 +49,7 @@
 * 27" select Torque Mode
 * 28" select Cadence Mode
 * 29" select eMtb Mode
-* All other walues for Power Mode
+* All other values for Power Mode
 
 ## Bottom Status Bar
 
