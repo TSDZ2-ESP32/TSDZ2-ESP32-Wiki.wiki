@@ -8,5 +8,5 @@ You should solder the three JST cable wires to the three sensor pins. Check on t
 
 <img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Bike-CFG-Temperature.png" width="30%"> If the sensor is installed, select the relative option in the Android application and enter the values for the two temperature thresholds.
 
-The ESP32 starts updating the controller Max Current and Max Power when the first threshold is crossed, down to 0 when the temperature reaches the second threshold (linear scale). 
+The ESP32 starts updating the controller Max Current and Max Power when the warning threshold is crossed, down to 0 when the temperature reaches the shutoff threshold (linear scale). 
 
