@@ -1,0 +1,23 @@
+I would like to clarify that I am not going to sell the boards directly or to create a business about it.
+It's just a hobby for me.
+In any case, ordering the boards directly on a site like PCBWay is much easier than you might think.
+I have actually some spare PCBs (5 / 6 ) and if someone wants them I can sell them at their cost that I paid for them.
+
+Here follows the instructions to order the PCBs on PCBWay (the manufacuturer i have used).
+
+Go to the [PCBWay](https://www.pcbway.com/) site and select on the upper manu _**PCB Instant Quote**_ and then select _**Quick-order PCB(Autofill parameters)**_ option.
+
+![Instant Quote](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op1.png)
+
+Then select **Add gerber file** and upload the [Gerber zip file](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/bin/PCB/Gerber_TSDZ2-ESP32.zip ). 
+
+![Autofill](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op1b.png)
+
+Then fill the data like the image below. I have highlighted the data you should fill-in. Leave the other data with the dafault values (in any case check if the values correspond to the following imges).
+
+Obviosly fill the two quantity values (PCBs and assembeled boards) with the number of boards you want to order.
+The PCB cost does not change ut to 10 PCBs but the cost will change according to the number of assembled boards (cost of components)
+
+![Data 1](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op2a.png)
+![Data 2](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op2b.png)
+![Data 3](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op2c.png)
