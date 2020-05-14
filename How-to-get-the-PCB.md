@@ -1,9 +1,11 @@
 I would like to clarify that I am not going to sell the boards directly or to create a business about it.
 It's just a hobby for me.
+
 In any case, ordering the boards directly on a site like PCBWay is much easier than you might think.
+
 I have actually some spare PCBs (5 / 6 ) and if someone wants them I can sell them at their cost that I paid for them.
 
-Here follows the instructions to order the PCBs on PCBWay (the manufacuturer i have used).
+Here follows the instructions to order the PCBs on PCBWay (the manufacturer i have used).
 
 Go to the [PCBWay](https://www.pcbway.com/) site and select on the upper manu _**PCB Instant Quote**_ and then select _**Quick-order PCB(Autofill parameters)**_ option.
 
@@ -31,3 +33,8 @@ And then select _**Add File**_ to upload the [Bill Of Material](https://github.c
 ![Place Order](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op4.png)
 
 And finally select _**Place order**_
+
+Now the order is placed and is under a review. Normally within 24 hours the order will be confirmed and you will get the final quote including the components cost.
+When the order is confirmed you could proceed with the payment (you can use PayPal) and the order goes in production 
+almost immediately.
+The PCB normally are done within 36/48 hours and the assembly takes normally about 10 days (depends if the components are in stock).
