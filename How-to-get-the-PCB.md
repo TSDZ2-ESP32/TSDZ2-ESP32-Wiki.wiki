@@ -47,6 +47,6 @@ The cost of the single board depends on the number of boards you order. I have p
 Due to the fixed costs, if you order 2 or 3 boards i suppose the cost will be about 70 - 90$.
 
 I must also say that PCBWay support is very kind and willing to solve any problems.
-In any case, for those who decide to place an order I am also vailable to provide support.
+In any case, for those who decide to place an order I am also available to provide support.
 
 
