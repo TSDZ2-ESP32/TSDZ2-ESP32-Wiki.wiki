@@ -25,6 +25,8 @@
 
 ## Connection Service
 
+* You could start/stop the connection service using the floating  bottom right circular button
+
 * Top left icon with the bluetooth logo shows the status of the backgroung connection service. 
    * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/bt_connected.png" width="3%">: service is running and is connected to the ESP32 board
    * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/bt_connecting.png" width="3%">: service is running and is trying to connect to the ESP32 Board
@@ -33,8 +35,6 @@
 * When the service is running the Notificaton bar will also show a notification (the small cyclist). The service could be stopped also opening the notification and clicking on the "Disconnect" button
 
    <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Main-PersistentNotification.png" width="20%">
-
-* The bottom right circular button is used for start/stop the connection service
 
 ## Riding mode and level 
 
