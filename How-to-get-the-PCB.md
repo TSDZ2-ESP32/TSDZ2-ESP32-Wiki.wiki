@@ -9,7 +9,7 @@ Here follows the instructions to order the PCBs on PCBWay (the manufacturer i ha
 
 If you decide to place an order on PCBWay please use the following link. It is a Referral Program link and in this way you  will help me recover part of the costs that I have incurred.
 
-**[PCBWay Order Link](https://www.pcbway.com/setinvite.aspx?inviteid=341334)**
+**[PCBWay Registration Link](https://www.pcbway.com/setinvite.aspx?inviteid=341334)**
 
 Select on the upper manu _**PCB Instant Quote**_ and then select _**Quick-order PCB(Autofill parameters)**_ option.
 
