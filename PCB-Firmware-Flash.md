@@ -5,12 +5,10 @@ The flash operation is done using a USB to serial adapter (FTDI adapter) connect
 ***
 
 **N.B.**
-
-_**The FTDI MUST be configured for 3.3V Operations (NOT 5V!)**_
-
-_**If not you will damage the board.**_
-
-In the example image below this is done by putting the yellow Jumper in the 3V3 side
+**To avoid damaging the board, follow these two instructions**
+1. _**The FTDI MUST be configured for 3.3V Operations (NOT 5V!)**_
+2. _**Never connect the FTDI VCC pin when the ESP32 is powered from the Bike Controller.**_
+_**In this case connect only the RXD,TXD and GND signals!**_
 
 ***
 
@@ -45,12 +43,4 @@ If the board is powered through the FTDI you could now use the Android Applicati
 When the FTDI is connected, you could also view the debug messages coming from the ESP32 using a program like [Putty](https://www.putty.org/).
 Confiugre Putty with the COM Port number od the FTDI adapter, 115200 Baud, 8 Bit, 1 stop bit and no parity.
 
-***
-
-**N.B.**
-
-_**Never connect the FTDI VCC pin when the ESP32 is powered from the Bike Controller.**_
-_**In this case connect only the RXD,TXD and GND signals!**_
-
-***
 
