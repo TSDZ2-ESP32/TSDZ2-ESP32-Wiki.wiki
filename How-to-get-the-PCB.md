@@ -7,7 +7,11 @@ I have actually some spare PCBs (5 / 6 ) and if someone wants them I can sell th
 
 Here follows the instructions to order the PCBs on PCBWay (the manufacturer i have used).
 
-Go to the [PCBWay](https://www.pcbway.com/) site and select on the upper manu _**PCB Instant Quote**_ and then select _**Quick-order PCB(Autofill parameters)**_ option.
+If you decide to place an order on PCBWay please use the following link. It is a Referral Program link and in this way you  will help me recover part of the costs that I have incurred.
+
+**[PCBWay Order Link](https://www.pcbway.com/setinvite.aspx?inviteid=341334)**
+
+Select on the upper manu _**PCB Instant Quote**_ and then select _**Quick-order PCB(Autofill parameters)**_ option.
 
 ![Instant Quote](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op1.png)
 
