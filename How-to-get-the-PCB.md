@@ -11,7 +11,7 @@ If you decide to place an order on PCBWay please use the following link to regis
 
 **[PCBWay Registration Link](https://www.pcbway.com/setinvite.aspx?inviteid=341334)**
 
-Select on the upper manu _**PCB Instant Quote**_ and then select _**Quick-order PCB(Autofill parameters)**_ option.
+Once registered, select on the upper manu _**PCB Instant Quote**_ and then select _**Quick-order PCB(Autofill parameters)**_ option.
 
 ![Instant Quote](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op1.png)
 
