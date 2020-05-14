@@ -35,6 +35,15 @@ And then select _**Add File**_ to upload the [Bill Of Material](https://github.c
 And finally select _**Place order**_
 
 Now the order is placed and is under a review. Normally within 24 hours the order will be confirmed and you will get the final quote including the components cost.
+
 When the order is confirmed you could proceed with the payment (you can use PayPal) and the order goes in production 
 almost immediately.
+
 The PCB normally are done within 36/48 hours and the assembly takes normally about 10 days (depends if the components are in stock).
+
+The cost of the single boards depends on the number of boards you order. I have paid about 160$ for 10 boards. So about 16$/board but you should consider also the import taxes (in Italy are quite high).
+Due to the fixed costs, if you order 2 or 3 boards i suppose the cost will be about 70 - 90$.
+
+For those who decide to place an order I am obviously available to provide support.
+
+
