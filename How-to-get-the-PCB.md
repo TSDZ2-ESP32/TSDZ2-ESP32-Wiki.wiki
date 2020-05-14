@@ -36,6 +36,8 @@ And finally select _**Place order**_
 
 Now the order is placed and is under a review. Normally within 24 hours the order will be confirmed and you will get the final quote including the components cost.
 
+When the order is placed you could also upload additional instructions: I suggest to upload the [photo 1](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/bin/PCB/PCB1.jpg) and [photo 2](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/bin/PCB/PCB2.jpg) of the already assembeld board as reference. This will help the correct component placements.
+
 When the order is confirmed you could proceed with the payment (you can use PayPal) and the order goes in production 
 almost immediately.
 
