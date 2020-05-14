@@ -40,7 +40,9 @@ For the connections use the dupont wires normally provided with the FTDI adapter
 **N.B.**
 When the flash is done. Disconnect the FTDI and then remove the IO0 Jumper in order to boot the ESP32 in normal mode.
 
-When the FTDI is connected, you could check the debug messages coming from the ESP32 using a program like [Putty](https://www.putty.org/).
+If the board is powered through the FTDI you could now use the Android Application to do the BT pairing, connect to the board and perform the initial configuration.
+
+When the FTDI is connected, you could also view the debug messages coming from the ESP32 using a program like [Putty](https://www.putty.org/).
 Confiugre Putty with the COM Port number od the FTDI adapter, 115200 Baud, 8 Bit, 1 stop bit and no parity.
 
 ***
