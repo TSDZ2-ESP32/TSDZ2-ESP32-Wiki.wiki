@@ -82,6 +82,19 @@ Then start the connection service and insert the Pairing PIN.
   </tr>
 </table>
 
+# Show Firmware Versions
+
+<table style="width:100%">
+  <tr>
+    <td>
+<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/FW-Versions.png" width="290px"> 
+    </td>
+    <td>
+    Select this option menu item to display the versions of the ESP32 and TSDZ2 Firmware
+    </td>
+ </tr>
+</table>
+
 # ESP32 Configuration
 
 <table style="width:100%">
