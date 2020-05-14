@@ -9,3 +9,5 @@
 [Android Application](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application)
 
 [Optional Temperature sensor](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Optional-Temperature-sensor)
+
+[How to get the PCB](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/How-to-get-the-PCB)
