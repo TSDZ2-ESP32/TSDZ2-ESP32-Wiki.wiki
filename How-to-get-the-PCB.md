@@ -7,7 +7,7 @@ I have actually some spare PCBs (5 / 6 ) and if someone wants them I can sell th
 
 Here follows the instructions to order the PCBs on PCBWay (the manufacturer i have used).
 
-If you decide to place an order on PCBWay please use the following link. It is a Referral Program link and in this way you  will help me recover part of the costs that I have incurred.
+If you decide to place an order on PCBWay please use the following link to register to PCBWay. It is a Referral Program link and in this way you  will help me recover part of the costs that I have incurred.
 
 **[PCBWay Registration Link](https://www.pcbway.com/setinvite.aspx?inviteid=341334)**
 
