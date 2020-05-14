@@ -21,3 +21,13 @@ The PCB cost does not change ut to 10 PCBs but the cost will change according to
 ![Data 1](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op2a.png)
 ![Data 2](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op2b.png)
 ![Data 3](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op2c.png)
+
+Now select _**Save to Cart**_ on the right side.
+
+![Chart](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op3.png)
+
+And then select _**Add File**_ to upload the [Bill Of Material](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/bin/PCB/BOM_TSDZ2-ESP32.xlsx) and [Pick And Place](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/bin/PCB/PickAndPlace_TSDZ2-ESP32.csv) files.
+
+![Place Order](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op4.png)
+
+And finally select _**Place order**_
