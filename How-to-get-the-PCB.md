@@ -41,7 +41,7 @@ almost immediately.
 
 The PCB normally are done within 36/48 hours and the assembly takes normally about 10 days (depends if the components are in stock).
 
-The cost of the single boards depends on the number of boards you order. I have paid about 160$ for 10 boards. About 16$/board but you should consider also the import taxes (in Italy are quite high).
+The cost of the single board depends on the number of boards you order. I have paid about 160$ for 10 boards. About 16$/board but you should consider also the import taxes (in Italy are quite high).
 Due to the fixed costs, if you order 2 or 3 boards i suppose the cost will be about 70 - 90$.
 
 I must also say that PCBWay support is very kind and willing to solve any problems.
