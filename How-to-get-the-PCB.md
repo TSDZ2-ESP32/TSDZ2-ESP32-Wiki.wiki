@@ -36,7 +36,7 @@ And then select _**Add File**_ to upload the [Bill Of Material](https://github.c
 
 ![Place Order](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op4.png)
 
-And finally select _**Place order**_
+And finally select _**Submit Order Now**_
 
 Now the order is placed and is under a review. Normally within 24 hours the order will be confirmed and you will get the final quote including the components cost.
 
