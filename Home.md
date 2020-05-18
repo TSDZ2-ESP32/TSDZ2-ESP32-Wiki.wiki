@@ -38,6 +38,8 @@ I currently use the VLCD5 display but i'm confident that also VLCD6 and XH18 wor
 
 In the future it will be possible to add support for different LCDs (as long as the protocol is known)
 
+You could easly order the board yourself, it is easy and you will receive the board **already assembled and ready to use**. Look the [How to get the Board](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/How-to-get-the-PCB) wiki page.
+
 ### Android Application
 
 <table style="width:100%">
