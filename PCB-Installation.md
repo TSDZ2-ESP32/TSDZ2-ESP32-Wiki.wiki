@@ -27,6 +27,12 @@ This description takes as reference the 6 wire LCD connector. Below an image sho
 </tr>
 </table>
 
+
+**N.B.**
+
+**It appears that some controllers have cables of different colors. Take the connector image as a reference and once the cables have been cut, check with a tester the correspondence between the signal and the color of the cable.**
+
+
 ## Wiring Scheme
 ![Wiring scheme](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCB/Wiring.png)
 
