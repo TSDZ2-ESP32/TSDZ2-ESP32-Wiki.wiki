@@ -1,9 +1,7 @@
 I would like to clarify that I am not going to sell the boards directly or to create a business about it.
 It's just a hobby for me.
 
-In any case, ordering the boards directly on a site like PCBWay is much easier than you might think.
-
-I have actually some spare PCBs (5 / 6 ) and if someone wants them I can sell them at their cost that I paid for them.
+Ordering the boards directly on a site like PCBWay is much easier than you might think.
 
 Here follows the instructions to order the PCBs on PCBWay (the manufacturer i have used).
 
