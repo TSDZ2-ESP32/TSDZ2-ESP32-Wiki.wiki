@@ -16,7 +16,7 @@ Once registered, select on the upper manu _**PCB Instant Quote**_ and then selec
 
 ![Instant Quote](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op1.png)
 
-Then select **Add gerber file** and upload the [Gerber zip file](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/bin/PCB/Gerber_TSDZ2-ESP32.zip ). 
+Then select **Add gerber file** and upload the [Gerber zip file](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/bin/PCB/Gerber_TSDZ2-ESP32.zip). 
 
 ![Autofill](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op1b.png)
 
