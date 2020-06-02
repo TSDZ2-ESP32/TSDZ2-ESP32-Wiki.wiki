@@ -30,7 +30,7 @@ Now select _**Save to Cart**_ on the right side.
 
 ![Chart](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op3.png)
 
-And then select _**Add File**_ to upload the [Bill Of Material](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/bin/PCB/BOM_TSDZ2-ESP32.xlsx) and [Pick And Place](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/bin/PCB/PickAndPlace_TSDZ2-ESP32.csv) files.
+And then select _**Add File**_ to upload the [Bill Of Material](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/bin/PCB/BOM_TSDZ2-ESP32.xlsx) and [Pick And Place](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-PCB/blob/master/PickAndPlace_TSDZ2-ESP32.xlsx) files.
 
 ![Place Order](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op4.png)
 
