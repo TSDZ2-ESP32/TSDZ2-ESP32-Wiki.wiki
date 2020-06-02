@@ -9,6 +9,9 @@ If you decide to place an order on PCBWay please use the following link to regis
 
 **[PCBWay Registration Link](https://www.pcbway.com/setinvite.aspx?inviteid=341334)**
 
+**Board Costs**
+Up to 10 assembled boards there are $ 35 fixed costs. 5 $ for the bare PCBs and 30 $ for the assembly service. Then there will be the variable cost of the components based on the number of assembled boards you want to buy. As a reference, the cost of the components should be around $ 15/16 per board if you buy less than 10 boards and around $ 12 per board if you order 10.
+
 Once registered, select on the upper manu _**PCB Instant Quote**_ and then select _**Quick-order PCB(Autofill parameters)**_ option.
 
 ![Instant Quote](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op1.png)
@@ -19,8 +22,7 @@ Then select **Add gerber file** and upload the [Gerber zip file](https://github.
 
 Then fill the data like the image below. I have highlighted the data you should fill-in. Leave the other data with the dafault values (in any case check if the values correspond to the following imges).
 
-Obviosly fill the two quantity values (PCBs and assembeled boards) with the number of boards you want to order.
-The PCB cost does not change ut to 10 PCBs but the cost will change according to the number of assembled boards (cost of components)
+Fill the two quantity values (number of bare PCBs and number of assembeled boards) with the number of boards you want to order. The minimum number of bare PCBs you could order is 5 but the cost will not change up to 10 PCBs. The number of assembled boards obvioulsy should be less than or equal the number of PCBs.
 
 ![Data 1](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op2a.png)
 ![Data 2](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op2b.png)
