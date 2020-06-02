@@ -12,7 +12,7 @@ If you decide to place an order on PCBWay please use the following link to regis
 **Board Costs**: 
 Up to 10 assembled boards there are $ 35 fixed costs. 5 $ for the bare PCBs and 30 $ for the assembly service. Then there will be the variable cost of the components based on the number of assembled boards you want to buy. As a reference, the cost of the components should be around $ 15/16 per board if you buy less than 10 boards and around $ 12 per board if you order 10.
 
-Once registered, select on the upper manu _**PCB Instant Quote**_ and then select _**Quick-order PCB(Autofill parameters)**_ option.
+Once registered, select on the upper menu _**PCB Instant Quote**_ and then select _**Quick-order PCB(Autofill parameters)**_ option.
 
 ![Instant Quote](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCBOrder/op1.png)
 
