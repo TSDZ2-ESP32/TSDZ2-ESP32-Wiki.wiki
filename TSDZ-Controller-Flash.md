@@ -1,4 +1,4 @@
-Download the last TSDZ2 project firmware from the following link [STM8/bin](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/tree/master/bin/STM8) and for the initial flash follow the instruction of the [OpenSource-EBike-firmware/TSDZ2_wiki](https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki/Flash-the-firmware-on-TSDZ2)
+Download the last TSDZ2 project firmware from the following link [STM8/bin](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/tree/master/bin/STM8) and for the initial flash follow the instruction of the [OpenSource-EBike-firmware/TSDZ2_wiki](https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki/Flash-the-firmware-on-TSDZ2) project
 
 There is also on Youtube a useful [video](https://www.youtube.com/watch?v=zChf_2K8rW8) of the user Jbalat which explains how to do.
 
