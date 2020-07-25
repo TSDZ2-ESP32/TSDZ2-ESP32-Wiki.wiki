@@ -17,11 +17,11 @@ This project adds Bluetooth LE capabilities to the the TSDZ2 e-bike engine.
 
 The project provides:
 * A new TSDZ2 controller firmware based on the [TSDZ Open source Firmware](https://github.com/OpenSource-EBike-firmware/TSDZ2_wiki/wiki)
-* A small PCB board connected between the Engine Controller Board and the Display.
-* An Android application used to interact with the TSDZ2 Engine Firmware through the Bluetooth interface
+* A small PCB board connected between the Motor Controller Board and the Display.
+* An Android application used to interact with the TSDZ2 Controller Firmware through the Bluetooth interface
 
 ### Controller Firmware
-Actually the TSDZ2 Controller firmware is based on the TSDZ Open Source Firmware version 0.20.0-beta1 (the last Firmware released for the LCD3 display) to which I added some small changes and improvements. I have also in plan to support in future the last Open Source Firmware developed for the 860c and SW102 displays.
+Actually the TSDZ2 Controller firmware is based on the TSDZ2 Open Source Firmware version 0.20.0-beta1 (the last Firmware released for the LCD3 display) to which I added some changes and improvements. I have also in plan to support in future the last Open Source Firmware developed for the 860c and SW102 displays.
 
 ### Add on Board
 The board is a small PCB (24x42mm) based on the ESP32 microcontroller. The board is small enough to be inserted inside the motor just over the controller board.
