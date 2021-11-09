@@ -47,11 +47,14 @@
   * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/walk_mode_icon.png" width="3%">: Walk Mode
   * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/cruise_mode_icon.png" width="3%">: Cruise Mode
 
-**The riding mode is selected on the LCD selecting the Wheel diameter**. **In this way when you turn on the LCD, the last used mode is resumed**. In any case the speed displayed on the LCD is correct because the ESP32 uses the Wheel diameter selected in the Android Application and adjust the data sent to the LCD according to the wheel diameter selected on the LCD.
+**The default riding mode at power-on is selected on the LCD selecting the Wheel diameter**. 
 * 27" select Torque Mode
 * 28" select Cadence Mode
 * 29" select eMtb Mode
 * All other values for Power Mode
+
+In any case the speed displayed on the LCD is correct because the ESP32 uses the Wheel diameter selected in the Android Application and adjust the data sent to the LCD according to the wheel diameter selected on the LCD.
+**It is possible override the default riding mode from the Android App**. Long press the riding mode icon and then select the riding mode from the popup menu. This is a temporary selection, when the system is switched-on the LCD selected dafault value is restored.
 
 ## Bottom Status Bar
 
@@ -61,6 +64,7 @@
   * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/street_icon.png" width="3%">: Street mode enabled
 
 **Street mode is selected on the LCD with the enable/disable 25Km/h setup option**.
+**It is possible override the LCD selected value from the Android App**. Long press the street mode icon and then select the mode from the popup menu. This is a temporary selection, when the system is switched-on the LCD selected dafault value is restored.
 
 ## Option Menu
 
@@ -133,7 +137,6 @@ For the temperature control, compared to version 0.20.0-beta1, if you have the D
 # Bike Firmware Update
 
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Start.png" width="24%">
-<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Message.png" width="24%">
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Progress.png" width="24%">
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-End.png" width="24%">
 This screen allows you to update the controller firmware.
