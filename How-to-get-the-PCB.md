@@ -3,7 +3,7 @@ It's just a hobby for me.
 
 ### PCB versions
 There are two PCB versions, v3 and v4.
-Version 3 is rated up to 65v of input voltage and is the first versione released.
+Version 3 is rated up to 65v of input voltage and is the first version released.
 
 Version 4 is rated up to 80v of input voltage and was relased due to the global chip shortage during 2021 because some chips used in version 3 was not available.
 
