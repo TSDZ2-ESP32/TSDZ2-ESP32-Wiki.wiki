@@ -54,6 +54,7 @@
 * All other values for Power Mode
 
 In any case the speed displayed on the LCD is correct because the ESP32 uses the Wheel diameter selected in the Android Application and adjust the data sent to the LCD according to the wheel diameter selected on the LCD.
+
 **It is possible override the default riding mode from the Android App**. Long press the riding mode icon and then select the riding mode from the popup menu. This is a temporary selection, when the system is switched-on the LCD selected dafault value is restored.
 
 ## Bottom Status Bar
@@ -64,6 +65,7 @@ In any case the speed displayed on the LCD is correct because the ESP32 uses the
   * <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/street_icon.png" width="3%">: Street mode enabled
 
 **Street mode is selected on the LCD with the enable/disable 25Km/h setup option**.
+
 **It is possible override the LCD selected value from the Android App**. Long press the street mode icon and then select the mode from the popup menu. This is a temporary selection, when the system is switched-on the LCD selected dafault value is restored.
 
 ## Option Menu
