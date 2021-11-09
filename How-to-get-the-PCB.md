@@ -4,8 +4,11 @@ It's just a hobby for me.
 ### PCB versions
 There are two PCB versions, v3 and v4.
 Version 3 is rated up to 65v of input voltage and is the first versione released.
+
 Version 4 is rated up to 80v of input voltage and was relased due to the global chip shortage during 2021 because some chips used in version 3 was not available.
+
 v4 is a better choice for those using a 14s battery as in that case with the v3 you only have about 5V of headroom.
+
 On the other hand the v3 has a slightly better DC/DC conversion efficiency and the PCB will be slightly cooler (about 3 C°)
 
 ### PCBWay Order
