@@ -133,7 +133,7 @@ Read [0.20.0-beta1 Configuration Parameters](https://github.com/OpenSource-EBike
 
 The dafault configured values are for a 36V motor with a 36V battery. Change the "System" and "Battery" setup according to your configuration 
 
-For the temperature control, compared to version 0.20.0-beta1, if you have the DS18B20 Themperature sensor connected to the ESP32 board, you could select the value "ESP32". In this case the Controller Throttle ADC input is not used.
+For the temperature control, compared to version 0.20.0-beta1, if you have the DS18B20 Temperature sensor connected to the ESP32 board, you could select the value "ESP32". In this case the Controller Throttle ADC input is not used.
 
 The "Hall calibration" item allows you to calibrate the firmware parameters for your motor to compensate for imperfections related to the hall sensors (positioning, sensitivity).
 It is not mandatory but it is advisable to run it at least once. [(youtube video)](https://youtu.be/0fh6AJjchpo)
