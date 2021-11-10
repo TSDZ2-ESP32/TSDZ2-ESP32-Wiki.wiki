@@ -25,7 +25,7 @@ My TSDZ2 Controller firmware was developed starting from the TSDZ2 Open Source F
 
 Compared to the initial firmware, I have added numerous changes that have significantly improved the responsiveness and efficiency of the motor.
 
-* The code has been speed optimized in many places and now the loop that reacts to external inputs runs four times faster (40 times per second instead of 10)
+* The code has been speed optimized in many places and now the main loop that reacts to external inputs, runs four times faster (40 times per second instead of 10)
 
 * I added the possibility to enable the "Field Weakening" which allows the motor to provide assistance up to almost 120rpm.
 
