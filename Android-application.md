@@ -90,13 +90,20 @@ In any case the speed displayed on the LCD is correct because the ESP32 uses the
 <table style="width:100%">
   <tr>
     <td><img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/BT-Cfg.png" width="540px"> </td>
-    <td>At the first use of the app it is necessary select the Bluetooth device to connect to.
+    <td>
 
-Press the 'scan' button to start the discovery of nearby Bluetooth devices then select the TSDZ2_ESP32 device and press OK to confirm the selection.
+At the first use of the app it is necessary select the Bluetooth device to connect to.
 
-Then start the connection service and insert the Pairing PIN.
+Press the 'SCAN' button to start the discovery of nearby Bluetooth devices then select the TSDZ2_ESP32 device and press 'OK' to confirm the selection and start the pairing process. 
 
-<b>The default PIN is 123456</b> but it is possible to change the pin when you flash a new ESP32 Firmware image.</td>
+Then you will be asked to enter a PIN. 
+- <b>The default PIN is 123456</b>
+
+When the pairing is done, you could exit from this screen and start the connection service.
+
+<b>*Note*</b>: is possible to change the pin when you flash a new ESP32 Firmware image.
+
+</td>
   </tr>
 </table>
 
