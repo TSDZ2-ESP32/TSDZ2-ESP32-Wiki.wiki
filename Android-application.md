@@ -2,17 +2,17 @@
 
 [Main dashboards](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#main-dashboards)
 
-[Bluetooth Setup](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application##bluetooth-setup)
-
-[Show Firmware versions](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#show-firmware-versions)
-
-[ESP32 Configuration](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#esp32-configuration)
+[Bluetooth Setup](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#bluetooth-setup)
 
 [Bike Configuration](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#bike-configuration)
 
-[Bike Firmware Update](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#bike-firmware-update)
+[ESP32 Configuration](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#esp32-configuration)
 
-[ESP32 Firmware Update](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#esp32-firmware-update)
+[Show Firmware versions](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#firmware---show-firmware-versions)
+
+[Bike Firmware Update](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#firmware---bike-firmware-update)
+
+[ESP32 Firmware Update](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#firmware---esp32-firmware-update)
 
 [Data Graph View](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#data-graph-view)
 
