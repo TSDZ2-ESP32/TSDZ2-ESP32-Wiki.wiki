@@ -34,8 +34,7 @@ Compared to the initial firmware, I have added numerous changes that have signif
 
 * And many others small things....
 
-Most of these improvements was also then added to the mbrusa TSDZ2 Firmaware version (https://endless-sphere.com/forums/viewtopic.php?f=30&t=110682)
-
+Most of these improvements were then also imported by mbrusa in its TSDZ2 Firmaware version (https://endless-sphere.com/forums/viewtopic.php?f=30&t=110682)
 
 ### Add on Board
 The board is a small PCB (24x42mm) based on the ESP32 microcontroller. The board is small enough to be inserted inside the motor just over the controller board.
