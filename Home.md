@@ -30,7 +30,7 @@ Compared to the initial firmware, I have added numerous changes that have signif
 * I added the possibility to enable the "Field Weakening" which allows the motor to provide assistance up to almost 120rpm.
 
 * The part that deals with the motor control has been completely redesigned and now the motor run quieter and cooler.
-[Optimized TSDZ2 Firmware](https://endless-sphere.com/forums/viewtopic.php?f=30&t=110121)
+ See [Optimized TSDZ2 Firmware](https://endless-sphere.com/forums/viewtopic.php?f=30&t=110121) for the details.
 
 * And many others small things....
 
