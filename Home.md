@@ -30,7 +30,7 @@ The code has been speed optimized in many places and now the loop that reacts to
 I added the possibility to enable the "Field Weakening" which allows the motor to provide assistance up to almost 120rpm.
 
 The part that deals with the motor control has been completely redesigned and now the motor run quieter and cooler.
-[Optimized TSDZ2 Firmware] (https://endless-sphere.com/forums/viewtopic.php?f=30&t=110121)
+[Optimized TSDZ2 Firmware](https://endless-sphere.com/forums/viewtopic.php?f=30&t=110121)
 
 And many others small things....
 
