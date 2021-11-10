@@ -10,11 +10,11 @@
 
 * [ESP32 Configuration](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#esp32-configuration)
 
-* [Show Firmware versions](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#firmware---show-firmware-versions)
+* [Firmware -> Show Firmware versions](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#firmware---show-firmware-versions)
 
-* [Bike Firmware Update](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#firmware---bike-firmware-update)
+* [Firmware -> Bike Firmware Update](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#firmware---bike-firmware-update)
 
-* [ESP32 Firmware Update](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#firmware---esp32-firmware-update)
+* [Firmware -> ESP32 Firmware Update](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#firmware---esp32-firmware-update)
 
 [Data Graph View](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#data-graph-view)
 
