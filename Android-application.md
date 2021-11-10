@@ -23,6 +23,14 @@
 
 ### Swipe left/right to change view
 
+## Controller/Display communication Status
+
+If there are problems in the communication between the ESP32 board and the TSDZ2 Controller or Display, a warning appears in the upper bar. 
+
+<img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/CommunicationError.png" width="40%">
+
+Clicking on it opens a pop-up indicating whether the communication problem concerns the Display or the Controller or both.
+
 ## Connection Service
 
 * You could start/stop the connection service using the floating  bottom right circular button
