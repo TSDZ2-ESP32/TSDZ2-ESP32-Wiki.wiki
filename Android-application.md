@@ -68,14 +68,14 @@ In any case the speed displayed on the LCD is correct because the ESP32 uses the
 
 **It is possible override the LCD selected value from the Android App**. Long press the street mode icon and then select the mode from the popup menu. This is a temporary selection, when the system is switched-on the LCD selected dafault value is restored.
 
-## Option Menu
+# Option Menu
 
 * The upper right dots opens the Main Option Menu
 
   <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/Main-OptionMenu.png" width="25%">
 
 
-# Bluetooth Setup
+## Bluetooth Setup
 
 <table style="width:100%">
   <tr>
@@ -90,7 +90,7 @@ Then start the connection service and insert the Pairing PIN.
   </tr>
 </table>
 
-# Bike Configuration
+## Bike Configuration
 
 <table style="width:100%">
 <tr>
@@ -115,7 +115,7 @@ The "Motor Tuning" item allows to change manually some motor firmware parameters
 </tr>
 </table>
 
-# ESP32 Configuration
+## ESP32 Configuration
 
 <table style="width:100%">
   <tr>
@@ -131,7 +131,7 @@ The "Motor Tuning" item allows to change manually some motor firmware parameters
   </tr>
 </table>
 
-# Firmware -> Show Firmware Versions
+## Firmware -> Show Firmware Versions
 
 <table style="width:100%">
   <tr>
@@ -161,7 +161,7 @@ When the update process starts, the bottom part of the screen shows a progress i
 
 At the end of the update proedure a popup message shows the operation result.
 
-# Firmware -> ESP32 Firmware Update
+## Firmware -> ESP32 Firmware Update
 
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/Android/ESP32-OTA.png" width="25%">
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/Android/ESP32-OTA-PIN.png" width="25%">
