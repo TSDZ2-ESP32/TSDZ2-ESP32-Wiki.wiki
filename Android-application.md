@@ -166,6 +166,7 @@ The "Motor Tuning" item allows to change manually some motor firmware parameters
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Start.png" width="24%">
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Progress.png" width="24%">
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-End.png" width="24%">
+
 This screen allows you to update the controller firmware.
 
 The "SELECT FILE" button allows to select the HEX image to flash. 
