@@ -138,6 +138,8 @@ For the temperature control, compared to version 0.20.0-beta1, if you have the D
 The "Hall calibration" item allows you to calibrate the firmware parameters for your motor to compensate for imperfections related to the hall sensors (positioning, sensitivity).
 It is not mandatory but it is advisable to run it at least once. [(youtube video)](https://youtu.be/0fh6AJjchpo)
 
+The "Motor Tuning" item allows to change manually some motor firmware parameters (Hall counter offset, rotor offset). It is used for testing purposes only. Don't change the values ​​unless you know well what you're doing.
+
 </td>
 </tr>
 </table>
