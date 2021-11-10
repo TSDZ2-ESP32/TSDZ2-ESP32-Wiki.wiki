@@ -90,35 +90,6 @@ Then start the connection service and insert the Pairing PIN.
   </tr>
 </table>
 
-# Show Firmware Versions
-
-<table style="width:100%">
-  <tr>
-    <td>
-<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/FW-Versions.png" width="290px"> 
-    </td>
-    <td>
-    Select this option menu item to display the versions of the ESP32 and TSDZ2 Firmware
-    </td>
- </tr>
-</table>
-
-# ESP32 Configuration
-
-<table style="width:100%">
-  <tr>
-    <td><img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/ESP32-Config.png" width="290px"> </td>
-    <td>With this screen it is possible to setup.
-
-* The data update frequency
-
-* The DS18B20 motor temperature probe pin nr. (leave the default value "4")
-
-* The message debug level (if a serial interface is connected to the board).</td>
-
-  </tr>
-</table>
-
 # Bike Configuration
 
 <table style="width:100%">
@@ -144,7 +115,36 @@ The "Motor Tuning" item allows to change manually some motor firmware parameters
 </tr>
 </table>
 
-# Bike Firmware Update
+# ESP32 Configuration
+
+<table style="width:100%">
+  <tr>
+    <td><img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/ESP32-Config.png" width="290px"> </td>
+    <td>With this screen it is possible to setup.
+
+* The data update frequency
+
+* The DS18B20 motor temperature probe pin nr. (leave the default value "4")
+
+* The message debug level (if a serial interface is connected to the board).</td>
+
+  </tr>
+</table>
+
+# Firmware -> Show Firmware Versions
+
+<table style="width:100%">
+  <tr>
+    <td>
+<img align="left" src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/FW-Versions.png" width="290px"> 
+    </td>
+    <td>
+    Select this option menu item to display the versions of the ESP32 and TSDZ2 Firmware
+    </td>
+ </tr>
+</table>
+
+# Firmware -> Bike Firmware Update
 
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Start.png" width="24%">
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Progress.png" width="24%">
@@ -161,7 +161,7 @@ When the update process starts, the bottom part of the screen shows a progress i
 
 At the end of the update proedure a popup message shows the operation result.
 
-# ESP32 Firmware Update
+# Firmware -> ESP32 Firmware Update
 
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/Android/ESP32-OTA.png" width="25%">
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/raw/master/images/Android/ESP32-OTA-PIN.png" width="25%">
