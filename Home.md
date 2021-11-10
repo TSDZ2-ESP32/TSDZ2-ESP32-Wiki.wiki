@@ -21,7 +21,21 @@ The project provides:
 * An Android application used to interact with the TSDZ2 Controller Firmware through the Bluetooth interface
 
 ### Controller Firmware
-Actually the TSDZ2 Controller firmware is based on the TSDZ2 Open Source Firmware version 0.20.0-beta1 (the last Firmware released for the LCD3 display) to which I added some changes and improvements. I have also in plan to support in future the last Open Source Firmware developed for the 860c and SW102 displays.
+My TSDZ2 Controller firmware was developed starting from the TSDZ2 Open Source Firmware version 0.20.0-beta1 (the last Firmware released for the LCD3 display).
+
+Compared to the initial firmware, I have added numerous changes that have significantly improved the responsiveness and efficiency of the motor.
+
+The code has been speed optimized in many places and now the loop that reacts to external inputs runs four times faster (40 times per second instead of 10)
+
+I added the possibility to enable the "Field Weakening" which allows the motor to provide assistance up to almost 120rpm.
+
+The part that deals with the motor control has been completely redesigned and now the motor run quieter and cooler.
+[Optimized TSDZ2 Firmware] (https://endless-sphere.com/forums/viewtopic.php?f=30&t=110121)
+
+And many others small things....
+
+Most of these improvements was also then added to the mbrusa TSDZ2 Firmaware version (https://endless-sphere.com/forums/viewtopic.php?f=30&t=110682)
+
 
 ### Add on Board
 The board is a small PCB (24x42mm) based on the ESP32 microcontroller. The board is small enough to be inserted inside the motor just over the controller board.
@@ -29,14 +43,14 @@ The board is a small PCB (24x42mm) based on the ESP32 microcontroller. The board
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCB/PCBInstalled.jpg" width="48%">
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/PCB/PCB.jpg" width="48%">
 
-The board exposes the Bluetooth interface used by the Android application but exposes also the [BT 4.0 Cycling Power Profile.](https://www.bluetooth.com/blog/part-2-the-wheels-on-the-bike-are-bluetooth-smart-bluetooth-smart-bluetooth-smart/)
+The board exposes the Bluetooth interface used by the Android application and the [BT 4.0 Cycling Power Profile.](https://www.bluetooth.com/blog/part-2-the-wheels-on-the-bike-are-bluetooth-smart-bluetooth-smart-bluetooth-smart/)
 In this way you could also use third party app (like Oruxmaps) to collect live riding data like speed, cadence, istantaneous Power, accumulated energy etc.
 
-The PCB board operates as "man in the middle" between motor controller and LCD. It receives the messages sent from the controller, translates the messages to the OEM LCD protocol and then send the messages to the OEM LCD. 
+The PCB board operates as "man in the middle" between motor controller and Display. It receives the messages sent from the controller, translates the messages to the OEM protocol and then send the messages to the OEM Display. 
 
-I currently use the VLCD5 display but i'm confident that also VLCD6 and XH18 works since they uses the same protocol.
+Actually the PCB is compatible with all Displays that use the OEM protocol (VLCD5, VLCD6 and XH18).
 
-In the future it will be possible to add support for different LCDs (as long as the protocol is known)
+In the future it will be possible to add support for different Dislplays (as long as the protocol is known)
 
 You could easly order the board yourself, it is easy and you will receive the board **already assembled and ready to use**. Look the [How to get the Board](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/How-to-get-the-PCB) wiki page.
 
