@@ -2,7 +2,7 @@
 
 [Main dashboards](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#main-dashboards)
 
-[Bluetooth Setup](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#bluetooth-setup)
+[Bluetooth Setup](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application##bluetooth-setup)
 
 [Show Firmware versions](https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/wiki/Android-application#show-firmware-versions)
 
@@ -152,7 +152,7 @@ The "Motor Tuning" item allows to change manually some motor firmware parameters
  </tr>
 </table>
 
-# Firmware -> Bike Firmware Update
+## Firmware -> Bike Firmware Update
 
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Start.png" width="24%">
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/Android/STM8-OTA-Progress.png" width="24%">
