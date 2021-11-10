@@ -25,14 +25,14 @@ My TSDZ2 Controller firmware was developed starting from the TSDZ2 Open Source F
 
 Compared to the initial firmware, I have added numerous changes that have significantly improved the responsiveness and efficiency of the motor.
 
-The code has been speed optimized in many places and now the loop that reacts to external inputs runs four times faster (40 times per second instead of 10)
+* The code has been speed optimized in many places and now the loop that reacts to external inputs runs four times faster (40 times per second instead of 10)
 
-I added the possibility to enable the "Field Weakening" which allows the motor to provide assistance up to almost 120rpm.
+* I added the possibility to enable the "Field Weakening" which allows the motor to provide assistance up to almost 120rpm.
 
-The part that deals with the motor control has been completely redesigned and now the motor run quieter and cooler.
+* The part that deals with the motor control has been completely redesigned and now the motor run quieter and cooler.
 [Optimized TSDZ2 Firmware](https://endless-sphere.com/forums/viewtopic.php?f=30&t=110121)
 
-And many others small things....
+* And many others small things....
 
 Most of these improvements was also then added to the mbrusa TSDZ2 Firmaware version (https://endless-sphere.com/forums/viewtopic.php?f=30&t=110682)
 
