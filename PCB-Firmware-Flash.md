@@ -1,6 +1,6 @@
 You need to do this operation just once, before to install the PCB in the Motor.
 
-The flash operation is done using a USB to serial adapter (FTDI adapter) connected the to the ESP32 PCB Header.
+The flash operation is done using a USB to serial adapter (FTDI adapter) connected to the ESP32 PCB Header.
 
 ***
 
