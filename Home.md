@@ -16,7 +16,7 @@
 This project adds Bluetooth LE capabilities to the the TSDZ2 e-bike motor.
 
 The project provides:
-* A new TSDZ2 optimized controller firmware
+* A new optimized TSDZ2 controller firmware
 * A small PCB board connected between the Motor Controller Board and the Display.
 * An Android application used to interact with the TSDZ2 Controller Firmware through the Bluetooth interface
 
