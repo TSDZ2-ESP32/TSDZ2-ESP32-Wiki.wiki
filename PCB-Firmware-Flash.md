@@ -15,10 +15,10 @@ _**In this case connect only the RXD,TXD and GND signals!**_
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/ESP32-FW/FTDI.jpg" width="40%">
 <img src="https://github.com/TSDZ2-ESP32/TSDZ2-ESP32-Wiki/blob/master/images/ESP32-FW/PCB-Header.jpg" width="40%">
 
-* The **PCB RXD** Header pin goes to the **FTDI TXD** signal
-* The **PCB TXD** Header pin goes to the **FTDI RXD** signal
-* The **PCB GND** Header pin goes to the **FTDI GND** signal
-* The **PCB 3V3** Header pin goes to the **FTDI VCC** signal
+* Connect the **PCB RXD** Header pin to the **FTDI TXD** signal
+* Connect the **PCB TXD** Header pin to the **FTDI RXD** signal
+* Connect the **PCB GND** Header pin to the **FTDI GND** signal
+* Connect the **PCB 3V3** Header pin to the **FTDI VCC** signal
 * The **PCB IO0 Header Pin should be shorted to GND** before Power On in order to activate the Download mode
 
 For the connections use the dupont wires normally provided with the FTDI adapter.
