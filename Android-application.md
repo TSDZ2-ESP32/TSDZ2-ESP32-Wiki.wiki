@@ -173,9 +173,7 @@ The "SELECT FILE" button allows to select the HEX image to flash.
 
 Once the HEX file is selected and verified, the "START UPDATE"button is enabled.
 
-Once the "START UPDATE" is pressed, the ESP32 board wait for a Power-off / Power-on sequence in order to activate the Controller update procedure (STM8 bootloader activation).
-
-When the update process starts, the bottom part of the screen shows a progress indicator.
+Once the "START UPDATE" is pressed, the update procedure start and the bottom part of the screen shows a progress indicator.
 
 At the end of the update proedure a popup message shows the operation result.
 
